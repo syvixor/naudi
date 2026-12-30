@@ -1,0 +1,35 @@
+[project]
+name = "naudi"
+version = "0.1.0"
+description = "command-line tool to convert image folders into .cbz archives."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+authors = [
+    { name = "syvixor", email = "syvixor@proton.me" }
+]
+dependencies = [
+    "pillow",
+    "prompt_toolkit",
+    "questionary",
+    "tqdm"
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Environment :: Console"
+]
+
+[project.urls]
+Homepage = "https://github.com/syvixor/naudi"
+
+[project.scripts]
+naudi = "src.cli:main"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["src"]
